@@ -1,2 +1,2 @@
 # swapmeister
-Most secure tradingbot software
+SwapMeister – Self-Learning AI Spot Scalper for Binance | Android
